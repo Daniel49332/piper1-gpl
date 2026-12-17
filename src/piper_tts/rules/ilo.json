@@ -1,0 +1,34 @@
+{
+  "language": "ilo",
+  "name": "Ilocano",
+  "orthography": "Ilocano (Iloko / Pagsasao nga Ilokano) — Northern Philippine (Austronesian) language of Luzon. Latin orthography; the digraph ⟨ng⟩ is a single letter /ŋ/.",
+  "notes": [
+    "Native morphemes write /u/ as ⟨o⟩ in the ultima and ⟨u⟩ elsewhere, so ⟨o⟩ is ambiguous between /o/ and /u/. ⟨e⟩ is /ɛ~e/ in the nuclear dialects and loanwords but /ɯ/ in native words in non-nuclear dialects. ⟨r⟩ is a tap /ɾ/, ⟨rr⟩ a trill /r/.",
+    "Unstressed /a/ is [ɐ] outside final syllables; /i/ and /u/ glide to [j]/[w] before another vowel. Glottal stop is phonemic but generally unwritten (⟨'⟩ / hyphen where marked)."
+  ],
+  "graphemes": {
+    "a": "a",
+    "b": "b",
+    "d": "d",
+    "e": "ɛ",
+    "g": "ɡ",
+    "h": "h",
+    "i": "i",
+    "k": "k",
+    "l": "l",
+    "m": "m",
+    "n": "n",
+    "ng": "ŋ",
+    "o": "o",
+    "p": "p",
+    "r": "ɾ",
+    "rr": "r",
+    "s": "s",
+    "t": "t",
+    "u": "u",
+    "w": "w",
+    "y": "j",
+    "ts": "tʃ",
+    "'": "ʔ",
+  }
+}

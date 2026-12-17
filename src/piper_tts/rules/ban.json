@@ -1,0 +1,39 @@
+{
+  "language": "ban",
+  "name": "Balinese",
+  "orthography": "Balinese (Basa Bali) in the Latin orthography (the Balinese script, Aksara Bali, is also in use and is not covered here).",
+  "notes": [
+    "Indonesian-style spelling conventions: ⟨c⟩=/tʃ/, ⟨j⟩=/dʒ/, ⟨ny⟩=/ɲ/, ⟨ng⟩=/ŋ/. Six vowels /i e ə a o u/; ⟨e⟩ writes both /e/ and /ə/ and word-final orthographic ⟨-a⟩ is typically realised as [ə]. ⟨f v z q x⟩ occur only in loanwords.",
+    "Open question: Clynes (1995: 30) reports that /a/ is realised [ə] phonological-word-finally in an open syllable, which the flat ⟨a⟩ = /a/ mapping here does not capture."
+  ],
+  "graphemes": {
+    "a": "a",
+    "b": "b",
+    "c": "tʃ",
+    "d": "d",
+    "e": "e",
+    "f": "f",
+    "g": "ɡ",
+    "h": "h",
+    "i": "i",
+    "j": "dʒ",
+    "k": "k",
+    "l": "l",
+    "m": "m",
+    "n": "n",
+    "ng": "ŋ",
+    "ny": "ɲ",
+    "o": "o",
+    "p": "p",
+    "q": "k",
+    "r": "r",
+    "s": "s",
+    "t": "t",
+    "u": "u",
+    "v": "f",
+    "w": "w",
+    "x": "ks",
+    "y": "j",
+    "z": "z"
+  }
+}

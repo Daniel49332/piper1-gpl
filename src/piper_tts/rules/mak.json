@@ -1,0 +1,37 @@
+{
+  "language": "mak",
+  "name": "Makasar",
+  "orthography": "Makasar/Makassarese (South Sulawesi, Austronesian), Latin orthography.",
+  "notes": [
+    "Palatal stops ⟨c j⟩=/c ɟ/, ⟨ng⟩=/ŋ/, ⟨ny⟩=/ɲ/ and a phonemic glottal stop written ⟨ʼ⟩.",
+	"Geminate consonants (doubled letters) are phonemic. Indonesian adstrate."
+  ],
+  "graphemes": {
+    "'": "ʔ",
+    "a": "a",
+    "b": "b",
+    "c": "c",
+    "d": "d",
+    "e": "e",
+    "g": "ɡ",
+    "h": "h",
+    "i": "i",
+    "j": "ɟ",
+    "k": "k",
+    "l": "l",
+    "m": "m",
+    "n": "n",
+    "ng": "ŋ",
+    "ny": "ɲ",
+    "o": "o",
+    "p": "p",
+    "r": "r",
+    "s": "s",
+    "t": "t",
+    "u": "u",
+    "w": "w",
+    "y": "j",
+    "ʼ": "ʔ",
+    "’": "ʔ"
+  }
+}

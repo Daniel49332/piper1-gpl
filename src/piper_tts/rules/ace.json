@@ -1,0 +1,41 @@
+{
+  "language": "ace",
+  "name": "Acehnese",
+  "orthography": "Acehnese (Basa Acèh / Acèh), Malayo-Polynesian language of Aceh, Sumatra.",
+  "notes": [
+	"Latin orthography (1980 standard, replacing the earlier Husaini/Dutch-based spelling); the Jawoë (Arabic-derived) script is also traditionally used and is NOT modelled here — input is assumed to be in the Latin orthography.",
+    "Ten oral vowel qualities; nasal vowels are written with a preceding apostrophe and are not enumerated as separate graphemes here. Word-final ⟨k⟩ is realised as a glottal stop."
+  ],
+  "notes": " ",
+  "graphemes": {
+    "a": "a",
+    "b": "b",
+    "c": "c",
+    "d": "d",
+    "e": "ə",
+    "eu": "ɯ",
+    "g": "ɡ",
+    "h": "h",
+    "i": "i",
+    "j": "ɟ",
+    "k": "k",
+    "l": "l",
+    "m": "m",
+    "n": "n",
+    "ng": "ŋ",
+    "ny": "ɲ",
+    "o": "ɔ",
+    "p": "p",
+    "r": "r",
+    "s": "s",
+    "sy": "ʃ",
+    "t": "t",
+    "u": "u",
+    "w": "w",
+    "y": "j",
+    "è": "ɛ",
+    "é": "e",
+    "ô": "o",
+    "ö": "ʌ"
+  }
+}
