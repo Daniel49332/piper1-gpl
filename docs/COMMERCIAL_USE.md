@@ -43,7 +43,7 @@ it says "Finetuned from U.S. English lessac voice", download the voice again.
 recordings. Apart from `ar_JO-clartts-medium`,
 `en_GB-northern_english_male-medium`, `en_US-sam-medium` and
 `eu_ES-antton-medium`, these voices' own datasets are
-CC0 as well, so nothing in the chain asks anything of you.
+CC0 or public domain as well, so nothing in the chain asks anything of you.
 
 | Voice | Dataset license |
 | ----- | --------------- |
@@ -51,6 +51,7 @@ CC0 as well, so nothing in the chain asks anything of you.
 | `ar_JO-clartts-medium` | CC BY 4.0 |
 | `bg_BG-dimitar-medium` | CC0 |
 | `de_DE-thorsten-medium` | CC0 |
+| `de_DE-thorsten_emotional-medium` | CC0. 8 emotions as speakers, fine-tuned from `de_DE-thorsten-medium` |
 | `en_GB-northern_english_male-medium` | CC BY-SA 4.0 |
 | `en_US-joe-medium` | CC0 |
 | `en_US-mike-medium` | CC0 |
@@ -59,6 +60,7 @@ CC0 as well, so nothing in the chain asks anything of you.
 | `eu_ES-antton-medium` | CC BY 4.0, synthetic recordings ([see below](#synthetic-recordings)) |
 | `fi_FI-harri-medium` | CC0 |
 | `hu_HU-imre-medium` | CC0 |
+| `ja_JP-kokoro-medium` | Public domain (LibriVox readings). Needs Piper 1.7.0 or higher |
 | `ne_NP-chitwan-medium` | CC0 |
 | `nl_BE-flemishguy-medium` | CC0 |
 | `nl_NL-alex-medium` | CC0 |
@@ -90,6 +92,7 @@ requirement for Hi-Fi TTS, in addition to whatever its own dataset asks for.
 | `bn_BD-google-medium` | CC BY-SA 4.0, plus the [CMU Indic license][cmu] for speaker `rm` | 16 speakers. The CMU license asks you to keep its copyright notice, which is in the `MODEL_CARD` |
 | `ca_ES-upc_ona-medium` | CC BY-SA 3.0 ES | `ca_ES-upc_ona-x_low` is trained from scratch |
 | `cs_CZ-jirka-medium` | CC0 | `cs_CZ-jirka-low` still descends from lessac |
+| `cy_GB-bu_tts-medium` | CC0 | 7 speakers |
 | `de_DE-kerstin-medium` | CC0 | |
 | `en_GB-alba-medium` | CC BY 4.0 | |
 | `en_GB-aru-medium` | CC BY 4.0 | 12 speakers |
@@ -107,6 +110,7 @@ requirement for Hi-Fi TTS, in addition to whatever its own dataset asks for.
 | `hu_HU-berta-medium` | CC0 | |
 | `it_IT-paola-medium` | CC0 | Retrained on a different recording set than the earlier paola |
 | `kn_IN-google-medium` | CC BY-SA 4.0 | 45 speakers |
+| `ml_IN-google-medium` | CC BY-SA 4.0 | 38 speakers |
 | `mr_IN-google-medium` | CC BY-SA 4.0 | 9 speakers |
 | `ne_NP-google-medium` | CC BY-SA 4.0 | 18 speakers; `ne_NP-google-x_low` is trained from scratch |
 | `nl_BE-nathalie-medium` | CC0 | |
@@ -117,6 +121,7 @@ requirement for Hi-Fi TTS, in addition to whatever its own dataset asks for.
 | `si_LK-google-medium` | CC BY-SA 4.0 | 11 speakers |
 | `sk_SK-lili-medium` | CC0 | |
 | `ta_IN-google-medium` | CC BY-SA 4.0 | 40 speakers |
+| `te_IN-google-medium` | CC BY-SA 4.0 | 39 speakers |
 | `uk_UA-lada-medium` | Apache 2.0 | New quality; `uk_UA-lada-x_low` is trained from scratch |
 | `uz_UZ-cv30fd02-medium` | CC0 | One Common Voice contributor; needs Piper 1.9.0 or higher |
 | `vi_VN-vais1000-medium` | CC BY 4.0 | |
@@ -187,8 +192,8 @@ licensing information lives (see [Voice licensing](LICENSING.md)).
 * **Everything fine-tuned from lessac or ryan.** That includes
   `en_US-libritts_r-medium` and `es_AR-daniela-high`, and, through an
   intermediate voice, `fa_IR-ganji` and `fa_IR-ganji_adabi` (from amir),
-  `lt_LT-reginute1` and `lt_LT-ingute` (from irina), `sv_SE-lisa` (from
-  the earlier talesyntese), and `de_DE-thorsten_emotional` (from the earlier thorsten).
+  `lt_LT-reginute1` and `lt_LT-ingute` (from irina), and `sv_SE-lisa` (from
+  the earlier talesyntese).
   These voices are being retrained over time.
 * **Non-commercial datasets**, whatever the base. Examples are hfc_female,
   hfc_male, ryan, semaine, l2arctic, saspeech, kss, hi_fi_captain, tsync2,
